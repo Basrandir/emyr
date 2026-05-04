@@ -1,0 +1,26 @@
+{
+  "name": "emyr",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite dev",
+    "build": "vite build",
+    "preview": "vite preview",
+    "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "@sveltejs/adapter-auto": "^6",
+    "@sveltejs/kit": "^2",
+    "@sveltejs/vite-plugin-svelte": "^5",
+    "svelte": "^5",
+    "vite": "^6"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4",
+    "svelte-check": "^4",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}

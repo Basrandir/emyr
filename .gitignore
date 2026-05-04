@@ -1,0 +1,8 @@
+/node_modules
+/.svelte-kit
+/build
+.DS_Store
+*.pem
+npm-debug.log*
+.pnpm-debug.log*
+.env*
